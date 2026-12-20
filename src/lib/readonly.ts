@@ -1,0 +1,35 @@
+/**
+ * 只读预览中需要禁用/标记的控件选择器。
+ * 与 styles-v10.css 的只读样式保持同一组控制面；store 仍是最终防线。
+ */
+export const READONLY_DISABLED_SELECTOR = [
+  ".main input:not([type='checkbox']):not([type='radio'])",
+  '.main select',
+  '.main textarea',
+  '.drawer input',
+  '.drawer select',
+  '.drawer textarea',
+  '.tree-toolbar .btn',
+  '.wb-tree .tree-action-btn',
+  '.wb-tree .tree-mini-btn',
+  '.wb-tree [data-action]',
+  '.doc-head .danger-text',
+  '.doc-head [data-ai-action="review"]',
+  '.ai-review-panel [data-ai-action="accept"]',
+  '.doc-version-actions .btn',
+  '.wb-mappings button',
+  '.mapping-add button',
+  '.settings-view .section-toolbar .btn',
+  '.settings-view .setting-card-actions .btn',
+  '.settings-view .danger-text',
+  '.settings-view .btn.danger',
+  ".settings-view form .btn[type='submit']",
+  '.view .page-head .btn.primary',
+  '.view .book-rename-btn',
+  '.drawer .drawer-actions .btn',
+  '.drawer [data-action="add-subline"]',
+  '.drawer .act-chip',
+  '.drawer .btn.danger',
+  '.drawer .btn.danger-text',
+  ".drawer form .btn[type='submit']",
+].join(',')

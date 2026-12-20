@@ -1,0 +1,55 @@
+/* ---------- v0.9: in-app confirmation / prompt dialogs ---------- */
+
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 800;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(38, 31, 24, 0.34);
+  backdrop-filter: blur(2px);
+}
+
+.dialog-panel {
+  width: min(420px, 100%);
+  padding: 20px 20px 16px;
+  border: 1px solid var(--border-strong);
+  border-radius: 13px;
+  background: var(--surface);
+  box-shadow: 0 24px 70px rgba(40, 30, 20, 0.24);
+}
+
+.dialog-title {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.dialog-danger .dialog-title {
+  color: #8a4f3d;
+}
+
+.dialog-message {
+  margin-top: 8px;
+  color: #5c5246;
+  font-size: 12px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+}
+
+.dialog-input {
+  margin-top: 12px;
+  width: 100%;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+screenshots/
+src-tauri/target/
+src-tauri/gen/schemas/
+.bench/
+.e2e/
+*.log
+*.plotloom
+*.plotloom-*
+*.plotloom.*
+.DS_Store
+*.tsbuildinfo

@@ -1,0 +1,495 @@
+/* ---------- v0.10: SQLite project bar (desktop only) ---------- */
+
+.project-bar {
+  flex: 0 0 34px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 0 18px;
+  background: #f7f1e6;
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+  color: #6d6255;
+  position: relative;
+  z-index: 55;
+}
+
+.project-bar-ready {
+  background: #f3ecdd;
+}
+
+/* 场景卡抽屉打开时完全隐藏项目栏，避免遮住抽屉顶部。 */
+.project-bar-hidden {
+  display: none;
+}
+
+.project-bar-collapsed {
+  flex-basis: 22px;
+  padding: 0 12px;
+  gap: 7px;
+}
+
+.project-bar-collapsed .btn {
+  padding: 1px 7px;
+  font-size: 10px;
+}
+
+.project-collapsed-label {
+  flex: 0 0 auto;
+  color: #827667;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.project-badge {
+  flex: 0 0 auto;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--ink);
+  color: #f8f1e6;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+
+.project-file {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  color: #4c4339;
+}
+
+.project-meta {
+  flex: 0 0 auto;
+  color: #827667;
+}
+
+.project-readonly {
+  flex: 0 0 auto;
+  padding: 2px 8px;
+  border: 1px solid #d8bcae;
+  border-radius: 99px;
+  background: #fbf0e9;
+  color: #8a4f3d;
+  white-space: nowrap;
+}
+
+.project-structure-status {
+  flex: 0 0 auto;
+  font-size: 10px;
+  color: #827667;
+  white-space: nowrap;
+}
+
+.project-structure-saving {
+  color: #9a6426;
+}
+
+.project-structure-dirty {
+  color: #9a6426;
+}
+
+.project-structure-saved {
+  color: #4f6b45;
+}
+
+.project-structure-error {
+  color: #8a3f2e;
+}
+
+.project-message {
+  min-width: 0;
+  max-width: 360px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #7a6f60;
+}
+
+.project-recent {
+  flex: 0 1 auto;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #8a6f4f;
+  font-size: 11px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.project-recent:hover {
+  color: var(--accent);
+}
+
+.project-spacer {
+  flex: 1 1 auto;
+}
+
+.project-error {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  max-width: 460px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: #f8e7df;
+  color: #8a3f2e;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.project-error-dismiss {
+  flex: 0 0 auto;
+  border: 0;
+  background: transparent;
+  color: #8a3f2e;
+  padding: 0 2px;
+  line-height: 1;
+}
+
+.project-busy {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #d8c9b4;
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: project-spin 0.8s linear infinite;
+}
+
+@keyframes project-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- M2: SQLite document save control ---------- */
+
+.project-save-control {
+  gap: 5px;
+}
+
+.project-save-control .save-status {
+  max-width: 160px;
+}
+
+.save-status-conflict {
+  background: #f4ddd8;
+  color: #8a3f2e;
+}
+
+.save-status-idle {
+  background: #ece5da;
+  color: #8a7f70;
+}
+
+/* ---------- M2: backups ---------- */
+
+.backup-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 700;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(38, 31, 24, 0.34);
+  backdrop-filter: blur(2px);
+}
+
+.backup-panel {
+  width: min(720px, 100%);
+  max-height: min(82vh, 760px);
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 13px;
+  background: var(--surface);
+  box-shadow: 0 24px 70px rgba(40, 30, 20, 0.24);
+}
+
+.backup-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.backup-title {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.backup-sub {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.backup-close {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 4px;
+}
+
+.backup-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--border);
+}
+
+.backup-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.backup-notice,
+.backup-error {
+  margin-top: 10px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.backup-notice {
+  background: #e8eddf;
+  color: #4f653f;
+}
+
+.backup-error {
+  background: #f8e7df;
+  color: #8a3f2e;
+}
+
+.backup-list {
+  min-height: 120px;
+  overflow: auto;
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface-2);
+}
+
+.backup-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.backup-row:last-child {
+  border-bottom: 0;
+}
+
+.backup-row-invalid {
+  opacity: 0.62;
+}
+
+.backup-row-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.backup-row-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink);
+}
+
+.backup-row-meta {
+  margin-top: 3px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.backup-kind {
+  flex: 0 0 auto;
+  padding: 1px 7px;
+  border-radius: 99px;
+  background: #eee5d6;
+  color: #6d6254;
+  font-size: 9.5px;
+}
+
+.backup-kind-manual {
+  background: #e6ecdd;
+  color: #4f6b45;
+}
+
+.backup-kind-pre-restore {
+  background: #f3e2d5;
+  color: #8a4f3d;
+}
+
+.backup-kind-weekly {
+  background: #e4e9f2;
+  color: #4c607d;
+}
+
+.backup-invalid {
+  color: #8a3f2e;
+  font-size: 10px;
+}
+
+.backup-empty {
+  padding: 26px 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.backup-foot {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+/* 恢复演练 */
+.backup-row-actions {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.backup-drill {
+  margin-top: 4px;
+  font-size: 9.5px;
+  line-height: 1.5;
+  color: #4f6f4f;
+}
+
+.backup-drill-fail {
+  color: #8a3f2e;
+}
+
+.project-error-hint {
+  flex: 0 0 auto;
+  color: #a06a3a;
+  font-size: 9.5px;
+}
+
+.project-recovery {
+  flex: 0 0 auto;
+  padding: 2px 7px;
+  border: 1px solid #ead4bd;
+  border-radius: 5px;
+  background: #fbf1e6;
+  color: #8a5a2e;
+  font-size: 9.5px;
+  white-space: nowrap;
+}
+
+.project-recovery:hover {
+  background: #f7e8d7;
+}
+
+.project-readonly-badge {
+  flex: 0 0 auto;
+  padding: 2px 7px;
+  border: 1px solid #c9d8e6;
+  border-radius: 5px;
+  background: #e7eef6;
+  color: #4f6f9a;
+  font-size: 9.5px;
+  white-space: nowrap;
+}
+
+.save-status-readonly {
+  color: #4f6f9a;
+}
+
+.backup-drill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.backup-drill-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.backup-mini-btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 5px;
+  padding: 0 5px;
+  font-size: 9px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.backup-mini-btn:hover {
+  background: #f1e8da;
+  color: var(--ink);
+}
+
+/* 只读预览：显式禁用数据修改控件（store 仍是最终防线）。 */
+.app-readonly .main input:not([type='checkbox']):not([type='radio']),
+.app-readonly .main select,
+.app-readonly .main textarea,
+.app-readonly .drawer input,
+.app-readonly .drawer select,
+.app-readonly .drawer textarea {
+  pointer-events: none;
+  background: #f4efe5;
+  color: #9a9082;
+  border-color: #e8dfd2;
+}
+
+.app-readonly .tree-toolbar .btn,
+.app-readonly .wb-tree .tree-action-btn,
+.app-readonly .wb-tree .tree-mini-btn,
+.app-readonly .wb-tree [data-action],
+.app-readonly .doc-head .danger-text,
+.app-readonly .doc-version-actions .btn,
+.app-readonly .wb-mappings button,
+.app-readonly .mapping-add button,
+.app-readonly .settings-view .section-toolbar .btn,
+.app-readonly .settings-view .setting-card-actions .btn,
+.app-readonly .settings-view .danger-text,
+.app-readonly .settings-view .btn.danger,
+.app-readonly .settings-view form .btn[type='submit'],
+.app-readonly .view .page-head .btn.primary,
+.app-readonly .drawer .drawer-actions .btn,
+.app-readonly .drawer .btn.danger,
+.app-readonly .drawer .btn.danger-text,
+.app-readonly .drawer form .btn[type='submit'] {
+  opacity: 0.42;
+  pointer-events: none;
+  cursor: not-allowed;
+  filter: grayscale(0.3);
+}
+
+[data-readonly-disabled='true'] {
+  opacity: 0.42;
+  pointer-events: none;
+  cursor: not-allowed;
+  filter: grayscale(0.3);
+}

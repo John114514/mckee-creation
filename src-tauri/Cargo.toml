@@ -1,0 +1,41 @@
+[package]
+name = "mckee-creation"
+version = "0.2.0"
+description = "麦基创作 · 多线叙事写作工具"
+authors = ["McKee"]
+edition = "2024"
+rust-version = "1.90"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "mckee_creation_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.6", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.7", features = [] }
+tauri-plugin-log = "2"
+rusqlite = { version = "0.43.0", features = ["bundled", "backup"] }
+rusqlite_migration = "2.9.0"
+thiserror = "2.0.21"
+tauri-plugin-dialog = "2.8.4"
+tauri-plugin-store = "2.5.1"
+tauri-plugin-single-instance = "2.5.5"
+sha2 = "0.11.1"
+zstd = "0.13.3"
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "native-tls", "charset", "gzip", "brotli", "deflate", "zstd"] }
+futures = "0.3"
+tokio = { version = "1", features = ["time"] }
+
+[target.'cfg(windows)'.dependencies]
+keyring = { version = "3", default-features = false, features = ["windows-native"] }
+
+[dev-dependencies]
+insta = "1.49.0"
+tempfile = "3.27.0"

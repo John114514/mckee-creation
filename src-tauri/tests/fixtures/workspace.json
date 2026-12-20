@@ -1,0 +1,4861 @@
+{
+  "format": "mckee-creation",
+  "formatVersion": 1,
+  "appVersion": "0.2.0",
+  "exportedAt": "2026-11-25T14:18:32.560Z",
+  "books": [
+    {
+      "id": "book-mist",
+      "title": "雾港纪事",
+      "subtitle": "关于潮汐、旧案与一个警探的悬疑",
+      "genre": "悬疑 / 单主角",
+      "targetWords": 320000,
+      "protagonistId": "c-shen",
+      "bookOutline": "雾港纪事：沈砚调查十年前的沉船与今天的失踪案。\n\n三卷主矛盾：失踪案 → 走私网 → 旧案真相。每卷的主线，就是沈砚在本卷面对的主要矛盾。\n\n支线是围绕调查展开的次要矛盾：林栀的证据、周放的旧案、阿澈的姐姐、林父的秘密。\n\n全书只跟随沈砚，不切视角；配角通过他的调查与对话出现。\n\n叙述层与结构层独立：总大纲描述走向，卷内主线/支线描述本卷矛盾。",
+      "volumes": [
+        {
+          "id": "v1",
+          "bookId": "book-mist",
+          "title": "第一卷 · 潮声",
+          "order": 1,
+          "mainConflict": "失踪案：港务局职员在潮汐旅馆失踪，沈砚追查第一具尸体。",
+          "volumeOutline": "本卷主矛盾：沈砚调查第一起失踪案，线索指向十年前的沉船。\n\n次要矛盾：林栀掌握海难证据；周放隐瞒旧案；阿澈寻找失踪的姐姐。\n\n本卷结束：第一具尸体浮出水面，雾港封港。",
+          "acts": [
+            {
+              "id": "v1-main-qi",
+              "kind": "qi",
+              "summary": "沈砚接手失踪案，进入潮汐旅馆 302。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v1-main-qi-seg-1",
+                  "actId": "v1-main-qi",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-qi-s1"
+                  ]
+                },
+                {
+                  "id": "v1-main-qi-seg-2",
+                  "actId": "v1-main-qi",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-qi-s2"
+                  ]
+                },
+                {
+                  "id": "v1-main-qi-seg-3",
+                  "actId": "v1-main-qi",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-qi-s3"
+                  ]
+                },
+                {
+                  "id": "v1-main-qi-seg-4",
+                  "actId": "v1-main-qi",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-qi-s4"
+                  ]
+                },
+                {
+                  "id": "v1-main-qi-seg-5",
+                  "actId": "v1-main-qi",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-qi-s5"
+                  ]
+                },
+                {
+                  "id": "v1-main-qi-seg-6",
+                  "actId": "v1-main-qi",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-qi-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v1-main-cheng",
+              "kind": "cheng",
+              "summary": "调查深入，林栀、周放、阿澈三条次要矛盾依次浮现。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v1-main-cheng-seg-1",
+                  "actId": "v1-main-cheng",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-cheng-s1"
+                  ]
+                },
+                {
+                  "id": "v1-main-cheng-seg-2",
+                  "actId": "v1-main-cheng",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-cheng-s2"
+                  ]
+                },
+                {
+                  "id": "v1-main-cheng-seg-3",
+                  "actId": "v1-main-cheng",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-cheng-s3"
+                  ]
+                },
+                {
+                  "id": "v1-main-cheng-seg-4",
+                  "actId": "v1-main-cheng",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v1-main-cheng-seg-5",
+                  "actId": "v1-main-cheng",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-cheng-s5"
+                  ]
+                },
+                {
+                  "id": "v1-main-cheng-seg-6",
+                  "actId": "v1-main-cheng",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-cheng-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v1-main-zhuan",
+              "kind": "zhuan",
+              "summary": "航海日志出现，证人翻供，沈砚发现内部有人掩盖。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v1-main-zhuan-seg-1",
+                  "actId": "v1-main-zhuan",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-zhuan-s1"
+                  ]
+                },
+                {
+                  "id": "v1-main-zhuan-seg-2",
+                  "actId": "v1-main-zhuan",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-zhuan-s2"
+                  ]
+                },
+                {
+                  "id": "v1-main-zhuan-seg-3",
+                  "actId": "v1-main-zhuan",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-zhuan-s3"
+                  ]
+                },
+                {
+                  "id": "v1-main-zhuan-seg-4",
+                  "actId": "v1-main-zhuan",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-zhuan-s4"
+                  ]
+                },
+                {
+                  "id": "v1-main-zhuan-seg-5",
+                  "actId": "v1-main-zhuan",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v1-main-zhuan-seg-6",
+                  "actId": "v1-main-zhuan",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-zhuan-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v1-main-he",
+              "kind": "he",
+              "summary": "第一具尸体浮出水面；雾港进入封港期。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 30000,
+              "segments": [
+                {
+                  "id": "v1-main-he-seg-1",
+                  "actId": "v1-main-he",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-he-s1"
+                  ]
+                },
+                {
+                  "id": "v1-main-he-seg-2",
+                  "actId": "v1-main-he",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v1-he-s2"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            }
+          ],
+          "sublines": [
+            {
+              "id": "v1-lin",
+              "name": "支线 · 记者林栀",
+              "kind": "sub",
+              "color": "#4f7cac",
+              "theme": "林栀掌握海难证据，牵出父亲的秘密",
+              "acts": [
+                {
+                  "id": "v1-lin-qi",
+                  "lineId": "v1-lin",
+                  "kind": "qi",
+                  "summary": "十年前的海难：林父把七号船舱的名单藏进海难档案。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": []
+                },
+                {
+                  "id": "v1-lin-cheng",
+                  "lineId": "v1-lin",
+                  "kind": "cheng",
+                  "summary": "她拿到航海日志，开始怀疑父亲。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-cheng-s1",
+                    "v1-cheng-s2"
+                  ]
+                },
+                {
+                  "id": "v1-lin-zhuan",
+                  "lineId": "v1-lin",
+                  "kind": "zhuan",
+                  "summary": "证人翻供，她的证据被指为伪造。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-zhuan-s3",
+                    "v1-zhuan-s4"
+                  ]
+                },
+                {
+                  "id": "v1-lin-he",
+                  "lineId": "v1-lin",
+                  "kind": "he",
+                  "summary": "封港前，她把最后一盘录音藏进旅馆。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-he-s1"
+                  ]
+                }
+              ],
+              "startBeforeMain": true,
+              "recallSceneId": "v1-qi-s3",
+              "startNote": "十年前的海难：林栀父亲与七号船舱"
+            },
+            {
+              "id": "v1-zhou",
+              "name": "支线 · 周放的旧案",
+              "kind": "sub",
+              "color": "#9a5b74",
+              "theme": "周放隐瞒十年前自己做过的事",
+              "acts": [
+                {
+                  "id": "v1-zhou-qi",
+                  "lineId": "v1-zhou",
+                  "kind": "qi",
+                  "summary": "周放把旧警局钥匙交给沈砚，却没有解释。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-qi-s3",
+                    "v1-qi-s5"
+                  ]
+                },
+                {
+                  "id": "v1-zhou-cheng",
+                  "lineId": "v1-zhou",
+                  "kind": "cheng",
+                  "summary": "档案柜少了一卷旧案。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-cheng-s3",
+                    "v1-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v1-zhou-zhuan",
+                  "lineId": "v1-zhou",
+                  "kind": "zhuan",
+                  "summary": "周放在仓库外站了一夜。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v1-zhou-he",
+                  "lineId": "v1-zhou",
+                  "kind": "he",
+                  "summary": "封港时，他第一次承认自己撒了谎。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-he-s1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v1-ache",
+              "name": "支线 · 阿澈的姐姐",
+              "kind": "sub",
+              "color": "#b07d3a",
+              "theme": "阿澈在码头寻找失踪的姐姐",
+              "acts": [
+                {
+                  "id": "v1-ache-qi",
+                  "lineId": "v1-ache",
+                  "kind": "qi",
+                  "summary": "阿澈把姐姐的纽扣交给沈砚。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-qi-s6"
+                  ]
+                },
+                {
+                  "id": "v1-ache-cheng",
+                  "lineId": "v1-ache",
+                  "kind": "cheng",
+                  "summary": "他在夜班船上看见姐姐的名字。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-cheng-s5"
+                  ]
+                },
+                {
+                  "id": "v1-ache-zhuan",
+                  "lineId": "v1-ache",
+                  "kind": "zhuan",
+                  "summary": "仓库对峙时，姐姐没有出现。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-zhuan-s4",
+                    "v1-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v1-ache-he",
+                  "lineId": "v1-ache",
+                  "kind": "he",
+                  "summary": "封港前，他决定留在雾港。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v1-he-s1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "scenes": [
+            {
+              "id": "v1-qi-s1",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-qi-seg-1"
+              },
+              "order": 1,
+              "title": "雾中来客",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-qi-s1-ov1",
+                  "name": "V1",
+                  "text": "雾夜，沈砚在旧警局接到周放的电话；失踪者最后出现在潮汐旅馆 302。沈砚拿到钥匙，第一次进入 302。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-qi-s1-ov1",
+              "draft": "节拍 1：雾夜旧警局，周放递来一把旧钥匙。\n节拍 2：302 房间整洁得反常，茶杯冷透，杯底压着一张十年前的船票。\n节拍 3：抽屉里的旧笔记写着周放的名字。",
+              "draftBasedOnOutlineVersionId": "v1-qi-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v1-qi-s2",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-qi-seg-2"
+              },
+              "order": 1,
+              "title": "码头问话",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-qi-s2-ov1",
+                  "name": "V1",
+                  "text": "码头问话：老板娘说 302 的客人每月初七来住一晚，登记簿上同一个假名写了十年。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                },
+                {
+                  "id": "v1-qi-s2-ov2",
+                  "name": "V2",
+                  "text": "码头问话（备选版）：先写老板娘看见 302 的灯在初七深夜亮起；她记得那个客人只住一晚。沈砚在登记簿上发现同一个假名写了十年。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-qi-s2-ov2",
+              "draft": "节拍 1：旅馆前台，老板娘擦杯子。\n节拍 2：登记簿上的假名与十年笔迹。\n节拍 3：沈砚把笔迹与某个人联系起来。",
+              "draftBasedOnOutlineVersionId": "v1-qi-s2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v1-qi-s3",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-qi-seg-3"
+              },
+              "order": 1,
+              "title": "旧警局的钥匙",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-qi-s3-ov1",
+                  "name": "V1",
+                  "text": "旧警局的钥匙打不开档案柜；周放没有解释钥匙的来历。沈砚发现柜子里少了一卷旧案。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-qi-s3-ov1",
+              "draft": "节拍 1：钥匙与锁不匹配。\n节拍 2：空掉的档案格。\n节拍 3：周放回避问题。",
+              "draftBasedOnOutlineVersionId": "v1-qi-s3-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v1-zhou-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v1-qi-s4",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-qi-seg-4"
+              },
+              "order": 1,
+              "title": "海难纪念馆",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-qi-s4-ov1",
+                  "name": "V1",
+                  "text": "海难纪念馆｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-qi-s4-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v1-qi-s4-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": true,
+              "locationId": "loc-museum"
+            },
+            {
+              "id": "v1-qi-s5",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-qi-seg-5"
+              },
+              "order": 1,
+              "title": "潮汐旅馆 302",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-qi-s5-ov1",
+                  "name": "V1",
+                  "text": "潮汐旅馆 302｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-qi-s5-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v1-qi-s5-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [
+                "v1-zhou-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v1-qi-s6",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-qi-seg-6"
+              },
+              "order": 1,
+              "title": "第一枚纽扣",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-qi-s6-ov1",
+                  "name": "V1",
+                  "text": "第一枚纽扣｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-qi-s6-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v1-qi-s6-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v1-ache-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v1-cheng-s1",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-cheng-seg-1"
+              },
+              "order": 1,
+              "title": "航海日志",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-cheng-s1-ov1",
+                  "name": "V1",
+                  "text": "航海日志｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-cheng-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v1-cheng-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v1-lin-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v1-cheng-s2",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-cheng-seg-2"
+              },
+              "order": 1,
+              "title": "雨夜追踪",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-cheng-s2-ov1",
+                  "name": "V1",
+                  "text": "雨夜追踪｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-cheng-s2-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v1-lin-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v1-cheng-s3",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-cheng-seg-3"
+              },
+              "order": 1,
+              "title": "证人翻供",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-cheng-s3-ov1",
+                  "name": "V1",
+                  "text": "证人翻供｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-cheng-s3-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v1-zhou-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-museum"
+            },
+            {
+              "id": "v1-cheng-s4",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-cheng-seg-4"
+              },
+              "order": 1,
+              "title": "档案室的灰",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-cheng-s4-ov1",
+                  "name": "V1",
+                  "text": "档案室的灰｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-cheng-s4-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v1-zhou-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v1-cheng-s5",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-cheng-seg-5"
+              },
+              "order": 1,
+              "title": "姐姐的项链",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-cheng-s5-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-cheng-s5-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v1-ache-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v1-cheng-s6",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-cheng-seg-6"
+              },
+              "order": 1,
+              "title": "暗流",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-cheng-s6-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-cheng-s6-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v1-zhuan-s1",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-zhuan-seg-1"
+              },
+              "order": 1,
+              "title": "沉船坐标",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-zhuan-s1-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-zhuan-s1-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v1-zhuan-s2",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-zhuan-seg-2"
+              },
+              "order": 1,
+              "title": "林父的电话",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-zhuan-s2-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-zhuan-s2-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-museum"
+            },
+            {
+              "id": "v1-zhuan-s3",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-zhuan-seg-3"
+              },
+              "order": 1,
+              "title": "仓库对峙",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-zhuan-s3-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-zhuan-s3-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v1-lin-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v1-zhuan-s4",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-zhuan-seg-4"
+              },
+              "order": 1,
+              "title": "背叛",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-zhuan-s4-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-zhuan-s4-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v1-lin-zhuan",
+                "v1-ache-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v1-zhuan-s5",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-zhuan-seg-5"
+              },
+              "order": 1,
+              "title": "潮水退去",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-zhuan-s5-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-zhuan-s5-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v1-zhou-zhuan",
+                "v1-ache-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v1-zhuan-s6",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-zhuan-seg-6"
+              },
+              "order": 1,
+              "title": "第二具尸体",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-zhuan-s6-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-zhuan-s6-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v1-he-s1",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-he-seg-1"
+              },
+              "order": 1,
+              "title": "雾散之前",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-he-s1-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-he-s1-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v1-lin-he",
+                "v1-zhou-he",
+                "v1-ache-he"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-museum"
+            },
+            {
+              "id": "v1-he-s2",
+              "volumeId": "v1",
+              "container": {
+                "type": "segment",
+                "segmentId": "v1-main-he-seg-2"
+              },
+              "order": 1,
+              "title": "封港",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v1-he-s2-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v1-he-s2-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            }
+          ],
+          "chapters": [
+            {
+              "id": "v1-ch1",
+              "volumeId": "v1",
+              "index": 1,
+              "title": "第 1 章 · 雾中来客",
+              "text": "雾从海面上漫过来的时候，沈砚正站在旧警局门口。\n\n钥匙是周放给他的。老警察没有解释，为什么一把十年没换的锁，今天忽然需要打开。\n\n“失踪的是港务局的人。”周放说，“家属昨天来报案。人最后一次出现，在潮汐旅馆。”\n\n沈砚抬头看了一眼天。雾把路灯裹成一团模糊的黄色，像一枚泡在水里的纽扣。\n\n302 房间没有人。床铺得很整齐，桌上放着一只冷掉的茶杯，杯底压着一张船票。船票是十年前的，日期被水泡过，只剩下一个模糊的“七”字。\n\n他拉开抽屉。里面躺着一本旧笔记，扉页上写着一个名字：周放。\n\n沈砚把笔记合上，又打开。第一页只有一句话：潮水会把埋下去的东西送回来。\n\n窗外，雾更浓了。",
+              "targetWords": 3000,
+              "status": "draft",
+              "mappings": [
+                {
+                  "id": "v1-ch1-m1",
+                  "sceneId": "v1-qi-s1",
+                  "coverage": "full",
+                  "note": ""
+                },
+                {
+                  "id": "v1-ch1-m2",
+                  "sceneId": "v1-qi-s2",
+                  "coverage": "partial",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "id": "v1-ch2",
+              "volumeId": "v1",
+              "index": 2,
+              "title": "第 2 章 · 潮汐旅馆",
+              "text": "潮汐旅馆的老板娘说，302 的客人从不退房。\n\n“他每个月都来住一晚，只住一晚。”她一边擦杯子一边说，“上个月是初七，这个月也是初七。”\n\n沈砚翻开登记簿。同一个名字，同一支笔迹，连续写了十年。名字是假的，笔迹却让他想起另一个人。\n\n林栀在码头等他。她带来一盘录音，录音里有人反复提到“七号船舱”。\n\n“我父亲也在那条船上。”她说这句话的时候，没有看他。\n\n阿澈蹲在系缆桩旁边，手里攥着一枚生锈的纽扣。纽扣背面刻着一个“周”字。\n\n沈砚忽然意识到，十年前的那场海难，可能从来没有结束。",
+              "targetWords": 3000,
+              "status": "revise",
+              "mappings": [
+                {
+                  "id": "v1-ch2-m1",
+                  "sceneId": "v1-qi-s2",
+                  "coverage": "partial",
+                  "note": ""
+                },
+                {
+                  "id": "v1-ch2-m2",
+                  "sceneId": "v1-qi-s3",
+                  "coverage": "full",
+                  "note": ""
+                },
+                {
+                  "id": "v1-ch2-m3",
+                  "sceneId": "v1-qi-s4",
+                  "coverage": "partial",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "id": "v1-ch3",
+              "volumeId": "v1",
+              "index": 3,
+              "title": "第 3 章 · 退潮之后",
+              "text": "退潮之后，码头露出大片黑色的淤泥。\n\n沈砚在淤泥里找到了第二只箱子。箱子里没有尸体，只有一叠被海水泡烂的档案。最上面一页还能看清：港务局，七号船，失踪人员名单。\n\n名单上有林栀父亲的名字，也有周放的名字。\n\n周放站在警戒线外，手里撑着那把旧伞。他没有靠近。\n\n“你早就知道。”沈砚说。\n\n周放没有否认。他只是看着海面，像在看一扇关了很久的门。\n\n远处，雾笛响了一声。封港期开始了。",
+              "targetWords": 3000,
+              "status": "revise",
+              "mappings": [
+                {
+                  "id": "v1-ch3-m1",
+                  "sceneId": "v1-qi-s4",
+                  "coverage": "partial",
+                  "note": ""
+                },
+                {
+                  "id": "v1-ch3-m2",
+                  "sceneId": "v1-qi-s5",
+                  "coverage": "full",
+                  "note": ""
+                },
+                {
+                  "id": "v1-ch3-m3",
+                  "sceneId": "v1-qi-s6",
+                  "coverage": "partial",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "bookId": "book-mist",
+          "title": "第二卷 · 暗流",
+          "order": 2,
+          "mainConflict": "走私网：海难、港务局与七号仓库连成一张网，沈砚被停职。",
+          "volumeOutline": "本卷主矛盾：沈砚追查港务局走私网，证据链在仓库大火中断裂。\n\n次要矛盾：林栀发现父亲的名字；阿澈进入夜班船；周放烧掉旧案卷。\n\n本卷结束：沈砚被停职，旧案卷成为唯一还能打开的门。",
+          "acts": [
+            {
+              "id": "v2-main-qi",
+              "kind": "qi",
+              "summary": "新线索把沈砚推向港务局和夜班船。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v2-main-qi-seg-1",
+                  "actId": "v2-main-qi",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-qi-s1"
+                  ]
+                },
+                {
+                  "id": "v2-main-qi-seg-2",
+                  "actId": "v2-main-qi",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-qi-s2"
+                  ]
+                },
+                {
+                  "id": "v2-main-qi-seg-3",
+                  "actId": "v2-main-qi",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-qi-s3"
+                  ]
+                },
+                {
+                  "id": "v2-main-qi-seg-4",
+                  "actId": "v2-main-qi",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-qi-s4"
+                  ]
+                },
+                {
+                  "id": "v2-main-qi-seg-5",
+                  "actId": "v2-main-qi",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-qi-s5"
+                  ]
+                },
+                {
+                  "id": "v2-main-qi-seg-6",
+                  "actId": "v2-main-qi",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-qi-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v2-main-cheng",
+              "kind": "cheng",
+              "summary": "走私账本出现；林栀看见父亲的名字。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v2-main-cheng-seg-1",
+                  "actId": "v2-main-cheng",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-cheng-s1"
+                  ]
+                },
+                {
+                  "id": "v2-main-cheng-seg-2",
+                  "actId": "v2-main-cheng",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-cheng-s2"
+                  ]
+                },
+                {
+                  "id": "v2-main-cheng-seg-3",
+                  "actId": "v2-main-cheng",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-cheng-s3"
+                  ]
+                },
+                {
+                  "id": "v2-main-cheng-seg-4",
+                  "actId": "v2-main-cheng",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v2-main-cheng-seg-5",
+                  "actId": "v2-main-cheng",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-cheng-s5"
+                  ]
+                },
+                {
+                  "id": "v2-main-cheng-seg-6",
+                  "actId": "v2-main-cheng",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-cheng-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v2-main-zhuan",
+              "kind": "zhuan",
+              "summary": "沈砚被停职；周放的旧案卷被烧。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v2-main-zhuan-seg-1",
+                  "actId": "v2-main-zhuan",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-zhuan-s1"
+                  ]
+                },
+                {
+                  "id": "v2-main-zhuan-seg-2",
+                  "actId": "v2-main-zhuan",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-zhuan-s2"
+                  ]
+                },
+                {
+                  "id": "v2-main-zhuan-seg-3",
+                  "actId": "v2-main-zhuan",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-zhuan-s3"
+                  ]
+                },
+                {
+                  "id": "v2-main-zhuan-seg-4",
+                  "actId": "v2-main-zhuan",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-zhuan-s4"
+                  ]
+                },
+                {
+                  "id": "v2-main-zhuan-seg-5",
+                  "actId": "v2-main-zhuan",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v2-main-zhuan-seg-6",
+                  "actId": "v2-main-zhuan",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-zhuan-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v2-main-he",
+              "kind": "he",
+              "summary": "仓库大火；证据链断裂。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 30000,
+              "segments": [
+                {
+                  "id": "v2-main-he-seg-1",
+                  "actId": "v2-main-he",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-he-s1"
+                  ]
+                },
+                {
+                  "id": "v2-main-he-seg-2",
+                  "actId": "v2-main-he",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v2-he-s2"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            }
+          ],
+          "sublines": [
+            {
+              "id": "v2-lin",
+              "name": "支线 · 林父的秘密",
+              "kind": "sub",
+              "color": "#4f7cac",
+              "theme": "林栀在账本里看见父亲的名字",
+              "acts": [
+                {
+                  "id": "v2-lin-qi",
+                  "lineId": "v2-lin",
+                  "kind": "qi",
+                  "summary": "林栀发现父亲每年初七都会失踪一晚。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-qi-s3",
+                    "v2-qi-s5"
+                  ]
+                },
+                {
+                  "id": "v2-lin-cheng",
+                  "lineId": "v2-lin",
+                  "kind": "cheng",
+                  "summary": "账本上的名字把林父与走私网连在一起。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-cheng-s2",
+                    "v2-cheng-s3"
+                  ]
+                },
+                {
+                  "id": "v2-lin-zhuan",
+                  "lineId": "v2-lin",
+                  "kind": "zhuan",
+                  "summary": "林栀在雨夜码头做出选择。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-zhuan-s3",
+                    "v2-zhuan-s4"
+                  ]
+                },
+                {
+                  "id": "v2-lin-he",
+                  "lineId": "v2-lin",
+                  "kind": "he",
+                  "summary": "她把父亲的录音藏进旅馆。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-he-s1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2-ache",
+              "name": "支线 · 阿澈的姐姐",
+              "kind": "sub",
+              "color": "#b07d3a",
+              "theme": "阿澈追到夜班船，发现姐姐还活着",
+              "acts": [
+                {
+                  "id": "v2-ache-qi",
+                  "lineId": "v2-ache",
+                  "kind": "qi",
+                  "summary": "阿澈在码头看见姐姐的背影。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-qi-s4"
+                  ]
+                },
+                {
+                  "id": "v2-ache-cheng",
+                  "lineId": "v2-ache",
+                  "kind": "cheng",
+                  "summary": "他混进夜班船，进入走私网络。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-cheng-s5"
+                  ]
+                },
+                {
+                  "id": "v2-ache-zhuan",
+                  "lineId": "v2-ache",
+                  "kind": "zhuan",
+                  "summary": "仓库后门，姐姐没有回头。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-zhuan-s4",
+                    "v2-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v2-ache-he",
+                  "lineId": "v2-ache",
+                  "kind": "he",
+                  "summary": "无人接听的电话，成了他最后的线索。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-he-s1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2-zhou",
+              "name": "支线 · 周放的自保",
+              "kind": "sub",
+              "color": "#9a5b74",
+              "theme": "周放在停职与旧案之间自保",
+              "acts": [
+                {
+                  "id": "v2-zhou-qi",
+                  "lineId": "v2-zhou",
+                  "kind": "qi",
+                  "summary": "周放把旧案卷从警局带走。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-qi-s2",
+                    "v2-qi-s6"
+                  ]
+                },
+                {
+                  "id": "v2-zhou-cheng",
+                  "lineId": "v2-zhou",
+                  "kind": "cheng",
+                  "summary": "他烧掉部分卷宗，却留下自己的笔记。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v2-zhou-zhuan",
+                  "lineId": "v2-zhou",
+                  "kind": "zhuan",
+                  "summary": "停职通知贴出，周放没有出现。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-zhuan-s2",
+                    "v2-zhuan-s3"
+                  ]
+                },
+                {
+                  "id": "v2-zhou-he",
+                  "lineId": "v2-zhou",
+                  "kind": "he",
+                  "summary": "大火之后，他彻底沉默。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v2-he-s1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "scenes": [
+            {
+              "id": "v2-qi-s1",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-qi-seg-1"
+              },
+              "order": 1,
+              "title": "失踪者的房间",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-qi-s1-ov1",
+                  "name": "V1",
+                  "text": "失踪者的房间｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-qi-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-qi-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v2-qi-s2",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-qi-seg-2"
+              },
+              "order": 1,
+              "title": "港务局",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-qi-s2-ov1",
+                  "name": "V1",
+                  "text": "港务局｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-qi-s2-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-qi-s2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [
+                "v2-zhou-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v2-qi-s3",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-qi-seg-3"
+              },
+              "order": 1,
+              "title": "林栀的录音笔",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-qi-s3-ov1",
+                  "name": "V1",
+                  "text": "林栀的录音笔｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-qi-s3-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-qi-s3-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v2-lin-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v2-qi-s4",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-qi-seg-4"
+              },
+              "order": 1,
+              "title": "阿澈的码头",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-qi-s4-ov1",
+                  "name": "V1",
+                  "text": "阿澈的码头｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-qi-s4-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-qi-s4-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v2-ache-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v2-qi-s5",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-qi-seg-5"
+              },
+              "order": 1,
+              "title": "夜班船",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-qi-s5-ov1",
+                  "name": "V1",
+                  "text": "夜班船｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-qi-s5-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-qi-s5-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v2-lin-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v2-qi-s6",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-qi-seg-6"
+              },
+              "order": 1,
+              "title": "一张旧船票",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-qi-s6-ov1",
+                  "name": "V1",
+                  "text": "一张旧船票｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-qi-s6-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-qi-s6-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v2-zhou-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v2-cheng-s1",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-cheng-seg-1"
+              },
+              "order": 1,
+              "title": "走私账本",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-cheng-s1-ov1",
+                  "name": "V1",
+                  "text": "走私账本｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-cheng-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v2-cheng-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v2-cheng-s2",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-cheng-seg-2"
+              },
+              "order": 1,
+              "title": "父亲的姓名",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-cheng-s2-ov1",
+                  "name": "V1",
+                  "text": "父亲的姓名｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-cheng-s2-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v2-lin-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v2-cheng-s3",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-cheng-seg-3"
+              },
+              "order": 1,
+              "title": "仓库入口",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-cheng-s3-ov1",
+                  "name": "V1",
+                  "text": "仓库入口｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-cheng-s3-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v2-lin-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v2-cheng-s4",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-cheng-seg-4"
+              },
+              "order": 1,
+              "title": "周放的抽屉",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-cheng-s4-ov1",
+                  "name": "V1",
+                  "text": "周放的抽屉｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-cheng-s4-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v2-zhou-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v2-cheng-s5",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-cheng-seg-5"
+              },
+              "order": 1,
+              "title": "潮汐表",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-cheng-s5-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-cheng-s5-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v2-ache-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v2-cheng-s6",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-cheng-seg-6"
+              },
+              "order": 1,
+              "title": "暗号",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-cheng-s6-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-cheng-s6-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v2-zhuan-s1",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-zhuan-seg-1"
+              },
+              "order": 1,
+              "title": "停职通知",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-zhuan-s1-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-zhuan-s1-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v2-zhuan-s2",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-zhuan-seg-2"
+              },
+              "order": 1,
+              "title": "烧毁的卷宗",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-zhuan-s2-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-zhuan-s2-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v2-zhou-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v2-zhuan-s3",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-zhuan-seg-3"
+              },
+              "order": 1,
+              "title": "林栀的选择",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-zhuan-s3-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-zhuan-s3-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v2-lin-zhuan",
+                "v2-zhou-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v2-zhuan-s4",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-zhuan-seg-4"
+              },
+              "order": 1,
+              "title": "阿澈的姐姐",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-zhuan-s4-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-zhuan-s4-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v2-lin-zhuan",
+                "v2-ache-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v2-zhuan-s5",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-zhuan-seg-5"
+              },
+              "order": 1,
+              "title": "雨夜码头",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-zhuan-s5-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-zhuan-s5-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v2-ache-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v2-zhuan-s6",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-zhuan-seg-6"
+              },
+              "order": 1,
+              "title": "枪声",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-zhuan-s6-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-zhuan-s6-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v2-he-s1",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-he-seg-1"
+              },
+              "order": 1,
+              "title": "大火之后",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-he-s1-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-he-s1-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v2-lin-he",
+                "v2-ache-he",
+                "v2-zhou-he"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v2-he-s2",
+              "volumeId": "v2",
+              "container": {
+                "type": "segment",
+                "segmentId": "v2-main-he-seg-2"
+              },
+              "order": 1,
+              "title": "断链",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-he-s2-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-he-s2-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v2-free-1",
+              "volumeId": "v2",
+              "container": {
+                "type": "free",
+                "freeZoneId": "v2-free-zone"
+              },
+              "order": 1,
+              "title": "雨夜独白",
+              "storyTime": "五日前 · 雨夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-free-1-ov1",
+                  "name": "V1",
+                  "text": "沈砚在雨夜整理录音，第一次听见林父的声音。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-free-1-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-hotel"
+            },
+            {
+              "id": "v2-free-2",
+              "volumeId": "v2",
+              "container": {
+                "type": "free",
+                "freeZoneId": "v2-free-zone"
+              },
+              "order": 2,
+              "title": "旧照片",
+              "storyTime": "四日前 · 黄昏",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-free-2-ov1",
+                  "name": "V1",
+                  "text": "沈砚在阿澈的箱子里找到一张旧照片，背面写着七号船舱。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-free-2-ov1",
+              "draft": "节拍 1：箱底的铁锈味。\n节拍 2：照片上的四个人。\n节拍 3：沈砚把照片折进证物袋。",
+              "draftBasedOnOutlineVersionId": "v2-free-2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v2-free-3",
+              "volumeId": "v2",
+              "container": {
+                "type": "free",
+                "freeZoneId": "v2-free-zone"
+              },
+              "order": 3,
+              "title": "无人接听的电话",
+              "storyTime": "三日前 · 夜",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v2-free-3-ov1",
+                  "name": "V1",
+                  "text": "沈砚给林栀打了三次电话，第三次被挂断。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v2-free-3-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            }
+          ],
+          "chapters": [
+            {
+              "id": "v2-ch1",
+              "volumeId": "v2",
+              "index": 1,
+              "title": "第 1 章 · 仓库大火",
+              "text": "仓库的火烧了一整夜。\n\n天亮的时候，沈砚在灰烬里找到半本账册。账册上有一串名字，其中一个被红笔圈了三次：林。\n\n林栀没有接电话。她的录音笔留在旅馆房间里，最后一段录音只有风声。\n\n停职通知贴在警局门口。沈砚站在通知下面，读完最后一行，忽然笑了。\n\n周放的抽屉空了。旧案卷不见了，只剩一圈被烟头烫黑的木纹。\n\n雨又开始下。雾港的雨总是从海上来的。",
+              "targetWords": 3000,
+              "status": "draft",
+              "mappings": [
+                {
+                  "id": "v2-ch1-m1",
+                  "sceneId": "v2-qi-s1",
+                  "coverage": "full",
+                  "note": ""
+                },
+                {
+                  "id": "v2-ch1-m2",
+                  "sceneId": "v2-free-1",
+                  "coverage": "partial",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "freeZone": {
+            "id": "v2-free-zone",
+            "title": "游离区 · 雾港侧写",
+            "note": "四幕之外的侧写与间章；仍跟随沈砚。",
+            "position": 999,
+            "sceneIds": [
+              "v2-free-1",
+              "v2-free-2",
+              "v2-free-3"
+            ]
+          }
+        },
+        {
+          "id": "v3",
+          "bookId": "book-mist",
+          "title": "第三卷 · 回响",
+          "order": 3,
+          "mainConflict": "旧案真相：沈砚必须在封港前找出真凶，并决定公开多少。",
+          "volumeOutline": "本卷主矛盾：旧案重开，沈砚把十年证据重新拼起来。\n\n次要矛盾：林父留下证词；阿澈做出选择；周放自白。\n\n本卷结束：真凶现形，秘密见光。",
+          "acts": [
+            {
+              "id": "v3-main-qi",
+              "kind": "qi",
+              "summary": "沈砚复职，重新梳理十年旧案。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v3-main-qi-seg-1",
+                  "actId": "v3-main-qi",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-qi-s1"
+                  ]
+                },
+                {
+                  "id": "v3-main-qi-seg-2",
+                  "actId": "v3-main-qi",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-qi-s2"
+                  ]
+                },
+                {
+                  "id": "v3-main-qi-seg-3",
+                  "actId": "v3-main-qi",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-qi-s3"
+                  ]
+                },
+                {
+                  "id": "v3-main-qi-seg-4",
+                  "actId": "v3-main-qi",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-qi-s4"
+                  ]
+                },
+                {
+                  "id": "v3-main-qi-seg-5",
+                  "actId": "v3-main-qi",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-qi-s5"
+                  ]
+                },
+                {
+                  "id": "v3-main-qi-seg-6",
+                  "actId": "v3-main-qi",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-qi-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v3-main-cheng",
+              "kind": "cheng",
+              "summary": "三条次要矛盾在同一个夜晚汇合。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v3-main-cheng-seg-1",
+                  "actId": "v3-main-cheng",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-cheng-s1"
+                  ]
+                },
+                {
+                  "id": "v3-main-cheng-seg-2",
+                  "actId": "v3-main-cheng",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-cheng-s2"
+                  ]
+                },
+                {
+                  "id": "v3-main-cheng-seg-3",
+                  "actId": "v3-main-cheng",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-cheng-s3"
+                  ]
+                },
+                {
+                  "id": "v3-main-cheng-seg-4",
+                  "actId": "v3-main-cheng",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v3-main-cheng-seg-5",
+                  "actId": "v3-main-cheng",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-cheng-s5"
+                  ]
+                },
+                {
+                  "id": "v3-main-cheng-seg-6",
+                  "actId": "v3-main-cheng",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-cheng-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v3-main-zhuan",
+              "kind": "zhuan",
+              "summary": "真凶浮出水面；沈砚付出代价。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "v3-main-zhuan-seg-1",
+                  "actId": "v3-main-zhuan",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-zhuan-s1"
+                  ]
+                },
+                {
+                  "id": "v3-main-zhuan-seg-2",
+                  "actId": "v3-main-zhuan",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-zhuan-s2"
+                  ]
+                },
+                {
+                  "id": "v3-main-zhuan-seg-3",
+                  "actId": "v3-main-zhuan",
+                  "index": 3,
+                  "title": "场段 3",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-zhuan-s3"
+                  ]
+                },
+                {
+                  "id": "v3-main-zhuan-seg-4",
+                  "actId": "v3-main-zhuan",
+                  "index": 4,
+                  "title": "场段 4",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-zhuan-s4"
+                  ]
+                },
+                {
+                  "id": "v3-main-zhuan-seg-5",
+                  "actId": "v3-main-zhuan",
+                  "index": 5,
+                  "title": "场段 5",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v3-main-zhuan-seg-6",
+                  "actId": "v3-main-zhuan",
+                  "index": 6,
+                  "title": "场段 6",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-zhuan-s6"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "v3-main-he",
+              "kind": "he",
+              "summary": "雾港退潮，秘密见光。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 30000,
+              "segments": [
+                {
+                  "id": "v3-main-he-seg-1",
+                  "actId": "v3-main-he",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-he-s1"
+                  ]
+                },
+                {
+                  "id": "v3-main-he-seg-2",
+                  "actId": "v3-main-he",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "v3-he-s2"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            }
+          ],
+          "sublines": [
+            {
+              "id": "v3-linfu",
+              "name": "支线 · 林父的证词",
+              "kind": "sub",
+              "color": "#4f7cac",
+              "theme": "林父留下证词，承认自己替人关门",
+              "acts": [
+                {
+                  "id": "v3-linfu-qi",
+                  "lineId": "v3-linfu",
+                  "kind": "qi",
+                  "summary": "沈砚在港务局地下室找到林父的录音。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-qi-s2"
+                  ]
+                },
+                {
+                  "id": "v3-linfu-cheng",
+                  "lineId": "v3-linfu",
+                  "kind": "cheng",
+                  "summary": "林父的证词指向七号船舱。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-cheng-s2",
+                    "v3-cheng-s3"
+                  ]
+                },
+                {
+                  "id": "v3-linfu-zhuan",
+                  "lineId": "v3-linfu",
+                  "kind": "zhuan",
+                  "summary": "证词公开前，林父失踪。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-zhuan-s4"
+                  ]
+                },
+                {
+                  "id": "v3-linfu-he",
+                  "lineId": "v3-linfu",
+                  "kind": "he",
+                  "summary": "录音成为定案的最后一环。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-he-s1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v3-ache",
+              "name": "支线 · 阿澈的选择",
+              "kind": "sub",
+              "color": "#b07d3a",
+              "theme": "阿澈在姐姐与真相之间做选择",
+              "acts": [
+                {
+                  "id": "v3-ache-qi",
+                  "lineId": "v3-ache",
+                  "kind": "qi",
+                  "summary": "阿澈带着项链回到雾港。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-qi-s3"
+                  ]
+                },
+                {
+                  "id": "v3-ache-cheng",
+                  "lineId": "v3-ache",
+                  "kind": "cheng",
+                  "summary": "他决定把姐姐的藏身点告诉沈砚。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-cheng-s3",
+                    "v3-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v3-ache-zhuan",
+                  "lineId": "v3-ache",
+                  "kind": "zhuan",
+                  "summary": "码头终局，他挡在姐姐前面。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-zhuan-s3"
+                  ]
+                },
+                {
+                  "id": "v3-ache-he",
+                  "lineId": "v3-ache",
+                  "kind": "he",
+                  "summary": "他带着项链离开雾港。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-he-s1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v3-zhou",
+              "name": "支线 · 周放的自白",
+              "kind": "sub",
+              "color": "#9a5b74",
+              "theme": "周放终于承认自己关上了七号船舱的门",
+              "acts": [
+                {
+                  "id": "v3-zhou-qi",
+                  "lineId": "v3-zhou",
+                  "kind": "qi",
+                  "summary": "周放回到旧警局，翻出最后一份卷宗。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-qi-s4",
+                    "v3-qi-s5"
+                  ]
+                },
+                {
+                  "id": "v3-zhou-cheng",
+                  "lineId": "v3-zhou",
+                  "kind": "cheng",
+                  "summary": "他把卷宗交给沈砚，却没有解释。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-cheng-s4"
+                  ]
+                },
+                {
+                  "id": "v3-zhou-zhuan",
+                  "lineId": "v3-zhou",
+                  "kind": "zhuan",
+                  "summary": "码头终局前，他站在警戒线外。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-zhuan-s5"
+                  ]
+                },
+                {
+                  "id": "v3-zhou-he",
+                  "lineId": "v3-zhou",
+                  "kind": "he",
+                  "summary": "退潮后，他留下自白。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "v3-he-s1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "scenes": [
+            {
+              "id": "v3-qi-s1",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-qi-seg-1"
+              },
+              "order": 1,
+              "title": "复职",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-qi-s1-ov1",
+                  "name": "V1",
+                  "text": "复职｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-qi-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-qi-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v3-qi-s2",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-qi-seg-2"
+              },
+              "order": 1,
+              "title": "旧案重开",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-qi-s2-ov1",
+                  "name": "V1",
+                  "text": "旧案重开｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-qi-s2-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-qi-s2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [
+                "v3-linfu-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v3-qi-s3",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-qi-seg-3"
+              },
+              "order": 1,
+              "title": "三人的夜晚",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-qi-s3-ov1",
+                  "name": "V1",
+                  "text": "三人的夜晚｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-qi-s3-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-qi-s3-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v3-ache-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v3-qi-s4",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-qi-seg-4"
+              },
+              "order": 1,
+              "title": "港务局地下室",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-qi-s4-ov1",
+                  "name": "V1",
+                  "text": "港务局地下室｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-qi-s4-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-qi-s4-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v3-zhou-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-sea"
+            },
+            {
+              "id": "v3-qi-s5",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-qi-seg-5"
+              },
+              "order": 1,
+              "title": "最后一盘录音",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-qi-s5-ov1",
+                  "name": "V1",
+                  "text": "最后一盘录音｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-qi-s5-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-qi-s5-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "v3-zhou-qi"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v3-qi-s6",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-qi-seg-6"
+              },
+              "order": 1,
+              "title": "潮汐线",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-qi-s6-ov1",
+                  "name": "V1",
+                  "text": "潮汐线｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-qi-s6-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-qi-s6-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v3-cheng-s1",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-cheng-seg-1"
+              },
+              "order": 1,
+              "title": "汇合",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-cheng-s1-ov1",
+                  "name": "V1",
+                  "text": "汇合｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-cheng-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "v3-cheng-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v3-cheng-s2",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-cheng-seg-2"
+              },
+              "order": 1,
+              "title": "林父的证词",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-cheng-s2-ov1",
+                  "name": "V1",
+                  "text": "林父的证词｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-cheng-s2-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v3-linfu-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v3-cheng-s3",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-cheng-seg-3"
+              },
+              "order": 1,
+              "title": "阿澈的决定",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-cheng-s3-ov1",
+                  "name": "V1",
+                  "text": "阿澈的决定｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-cheng-s3-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v3-linfu-cheng",
+                "v3-ache-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-sea"
+            },
+            {
+              "id": "v3-cheng-s4",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-cheng-seg-4"
+              },
+              "order": 1,
+              "title": "仓库重逢",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-cheng-s4-ov1",
+                  "name": "V1",
+                  "text": "仓库重逢｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-cheng-s4-ov1",
+              "draft": "",
+              "status": "outlined",
+              "subActIds": [
+                "v3-ache-cheng",
+                "v3-zhou-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v3-cheng-s5",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-cheng-seg-5"
+              },
+              "order": 1,
+              "title": "沈砚的推理",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-cheng-s5-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-cheng-s5-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v3-cheng-s6",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-cheng-seg-6"
+              },
+              "order": 1,
+              "title": "第二艘船",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-cheng-s6-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-cheng-s6-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v3-zhuan-s1",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-zhuan-seg-1"
+              },
+              "order": 1,
+              "title": "真凶",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-zhuan-s1-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-zhuan-s1-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v3-zhuan-s2",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-zhuan-seg-2"
+              },
+              "order": 1,
+              "title": "林栀的代价",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-zhuan-s2-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-zhuan-s2-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-sea"
+            },
+            {
+              "id": "v3-zhuan-s3",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-zhuan-seg-3"
+              },
+              "order": 1,
+              "title": "码头终局",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-shen",
+                "c-zhou"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-zhuan-s3-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-zhuan-s3-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v3-ache-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            },
+            {
+              "id": "v3-zhuan-s4",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-zhuan-seg-4"
+              },
+              "order": 1,
+              "title": "周放的自白",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-zhuan-s4-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-zhuan-s4-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v3-linfu-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-police"
+            },
+            {
+              "id": "v3-zhuan-s5",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-zhuan-seg-5"
+              },
+              "order": 1,
+              "title": "退潮",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-shen",
+                "c-ache"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-zhuan-s5-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-zhuan-s5-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v3-zhou-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-archive"
+            },
+            {
+              "id": "v3-zhuan-s6",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-zhuan-seg-6"
+              },
+              "order": 1,
+              "title": "最后一具尸体",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-zhuan-s6-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-zhuan-s6-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-dock"
+            },
+            {
+              "id": "v3-he-s1",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-he-seg-1"
+              },
+              "order": 1,
+              "title": "秘密见光",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-shen",
+                "c-lin"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-he-s1-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-he-s1-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [
+                "v3-linfu-he",
+                "v3-ache-he",
+                "v3-zhou-he"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-sea"
+            },
+            {
+              "id": "v3-he-s2",
+              "volumeId": "v3",
+              "container": {
+                "type": "segment",
+                "segmentId": "v3-main-he-seg-2"
+              },
+              "order": 1,
+              "title": "新的潮声",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-shen"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "v3-he-s2-ov1",
+                  "name": "V1",
+                  "text": "",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "v3-he-s2-ov1",
+              "draft": "",
+              "status": "empty",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-warehouse"
+            }
+          ],
+          "chapters": [
+            {
+              "id": "v3-ch1",
+              "volumeId": "v3",
+              "index": 1,
+              "title": "第 1 章 · 复职",
+              "text": "复职的第一天，沈砚把十年的旧案重新摊在桌上。\n\n三份档案，三个人，三条线，最后都指向同一艘船。\n\n林栀在傍晚出现。她瘦了很多，手里拿着最后一盘录音。\n\n“我父亲不是凶手。”她说，“但他替凶手关了十年的门。”\n\n阿澈站在门口，没有进来。他姐姐的项链挂在他脖子上，链坠是一枚小小的船锚。\n\n沈砚按下播放键。录音里，周放的声音很轻：潮水会把埋下去的东西送回来。\n\n窗外，雾正在退。",
+              "targetWords": 3000,
+              "status": "draft",
+              "mappings": [
+                {
+                  "id": "v3-ch1-m1",
+                  "sceneId": "v3-zhuan-s1",
+                  "coverage": "full",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "id": "c-shen",
+          "name": "沈砚",
+          "role": "主角 / 警探",
+          "description": "被停职又复职的旧案警探。",
+          "arc": "从追查者变成秘密的承担者。"
+        },
+        {
+          "id": "c-lin",
+          "name": "林栀",
+          "role": "记者",
+          "description": "追查海难真相的记者。",
+          "arc": "从寻找父亲到接受父亲的沉默。"
+        },
+        {
+          "id": "c-ache",
+          "name": "阿澈",
+          "role": "码头少年",
+          "description": "寻找失踪姐姐的少年。",
+          "arc": "从被保护者变成做选择的人。"
+        },
+        {
+          "id": "c-zhou",
+          "name": "周放",
+          "role": "老警察",
+          "description": "把钥匙交给沈砚的人。",
+          "arc": "从掩盖者变成最后一个证人。"
+        },
+        {
+          "id": "c-linfu",
+          "name": "林父",
+          "role": "港务局旧人",
+          "description": "七号船舱的守门人。",
+          "arc": "沉默十年后留下证词。"
+        },
+        {
+          "id": "c-sister",
+          "name": "阿澈的姐姐",
+          "role": "失踪者",
+          "description": "十年前海难中失踪的人。",
+          "arc": "从失踪者变成走私网络的活口。"
+        },
+        {
+          "id": "c-erin",
+          "name": "艾琳",
+          "role": "港务局外籍顾问",
+          "description": "港务局的美国籍顾问，掌握七号船舱的外部资料。",
+          "arc": "在港务局与沈砚之间提供一条外部线索。"
+        }
+      ],
+      "locations": [
+        {
+          "id": "loc-police",
+          "name": "旧警局",
+          "type": "地点",
+          "description": "十年没有换锁的旧楼。"
+        },
+        {
+          "id": "loc-hotel",
+          "name": "潮汐旅馆",
+          "type": "地点",
+          "description": "302 的客人每月初七来住一晚。"
+        },
+        {
+          "id": "loc-dock",
+          "name": "雾港码头",
+          "type": "地点",
+          "description": "退潮后露出黑色淤泥。"
+        },
+        {
+          "id": "loc-museum",
+          "name": "海难纪念馆",
+          "type": "地点",
+          "description": "十年前那场海难的公开档案。"
+        },
+        {
+          "id": "loc-archive",
+          "name": "港务局档案室",
+          "type": "地点",
+          "description": "七号船舱的旧卷宗存放处。"
+        },
+        {
+          "id": "loc-warehouse",
+          "name": "七号仓库",
+          "type": "地点",
+          "description": "走私网络的终点。"
+        },
+        {
+          "id": "loc-sea",
+          "name": "雾港外海",
+          "type": "地点",
+          "description": "沉船所在的海域。"
+        }
+      ],
+      "events": [
+        {
+          "id": "ev-1",
+          "title": "十年前的沉船夜",
+          "time": "十年前 · 七月初七",
+          "locationId": "loc-sea",
+          "characterIds": [
+            "c-linfu",
+            "c-sister",
+            "c-zhou"
+          ],
+          "note": "七号船舱沉没，三人各自带走了同一个秘密。"
+        },
+        {
+          "id": "ev-2",
+          "title": "第一起失踪",
+          "time": "十日前",
+          "locationId": "loc-hotel",
+          "characterIds": [
+            "c-shen"
+          ],
+          "sceneId": "v1-qi-s1",
+          "note": "港务局工作人员在潮汐旅馆 302 失踪。"
+        },
+        {
+          "id": "ev-3",
+          "title": "林栀拿到航海日志",
+          "time": "七日前",
+          "locationId": "loc-archive",
+          "characterIds": [
+            "c-lin"
+          ],
+          "sceneId": "v1-cheng-s1",
+          "note": "日志上出现七号船舱。"
+        },
+        {
+          "id": "ev-4",
+          "title": "阿澈发现姐姐的项链",
+          "time": "五日前",
+          "locationId": "loc-dock",
+          "characterIds": [
+            "c-ache",
+            "c-sister"
+          ],
+          "sceneId": "v1-cheng-s5",
+          "note": "项链背面刻着周字。"
+        },
+        {
+          "id": "ev-5",
+          "title": "七号仓库对峙",
+          "time": "当夜",
+          "locationId": "loc-warehouse",
+          "characterIds": [
+            "c-shen",
+            "c-ache",
+            "c-zhou"
+          ],
+          "sceneId": "v2-zhuan-s4",
+          "note": "仓库起火，证据链断裂。"
+        }
+      ],
+      "connections": [
+        {
+          "id": "conn-v1-lin-main",
+          "fromType": "act",
+          "fromId": "v1-lin-qi",
+          "toType": "act",
+          "toId": "v1-main-qi",
+          "kind": "theme",
+          "note": "林栀的录音与沈砚的失踪案同频。",
+          "fulfilled": true
+        },
+        {
+          "id": "conn-v1-zhou-main",
+          "fromType": "act",
+          "fromId": "v1-zhou-he",
+          "toType": "act",
+          "toId": "v1-main-zhuan",
+          "kind": "character",
+          "note": "周放的旧案卷把本卷主线推向转。",
+          "fulfilled": true
+        },
+        {
+          "id": "conn-v2-ache-main",
+          "fromType": "act",
+          "fromId": "v2-ache-cheng",
+          "toType": "act",
+          "toId": "v2-main-qi",
+          "kind": "theme",
+          "note": "阿澈进入夜班船，与沈砚的走私线同频。",
+          "fulfilled": false
+        },
+        {
+          "id": "conn-v2-free-lin",
+          "fromType": "scene",
+          "fromId": "v2-free-3",
+          "toType": "act",
+          "toId": "v2-lin-zhuan",
+          "kind": "foreshadow",
+          "note": "无人接听的电话，是林栀线转的伏笔。",
+          "fulfilled": true
+        },
+        {
+          "id": "conn-v3-linfu-main",
+          "fromType": "act",
+          "fromId": "v3-linfu-zhuan",
+          "toType": "act",
+          "toId": "v3-main-zhuan",
+          "kind": "reveal",
+          "note": "林父的证词揭开本卷主线的真凶方向。",
+          "fulfilled": false
+        },
+        {
+          "id": "conn-v3-linfu-ache",
+          "fromType": "act",
+          "fromId": "v3-linfu-he",
+          "toType": "act",
+          "toId": "v3-ache-zhuan",
+          "kind": "causal",
+          "note": "证词公开，促使阿澈在码头做出选择。",
+          "fulfilled": true
+        },
+        {
+          "id": "conn-v2-ache-v3-ache",
+          "fromType": "act",
+          "fromId": "v2-ache-he",
+          "toType": "act",
+          "toId": "v3-ache-qi",
+          "kind": "foreshadow",
+          "note": "第二卷的项链，在第三卷开头兑现。",
+          "fulfilled": false
+        }
+      ],
+      "organizations": [
+        {
+          "id": "org-cn",
+          "name": "中国",
+          "type": "country",
+          "description": "雾港所属的国家。"
+        },
+        {
+          "id": "org-gov",
+          "name": "中国政府",
+          "type": "government",
+          "description": "中央政府。"
+        },
+        {
+          "id": "org-city",
+          "name": "雾港市政府",
+          "type": "government",
+          "description": "雾港地方政府的总称。"
+        },
+        {
+          "id": "org-old-police",
+          "name": "旧警局",
+          "type": "institution",
+          "description": "沈砚与周放工作过的旧警局。"
+        },
+        {
+          "id": "org-port",
+          "name": "港务局",
+          "type": "institution",
+          "description": "掌握七号船舱档案的港务机构。"
+        },
+        {
+          "id": "org-daily",
+          "name": "雾港日报",
+          "type": "company",
+          "description": "林栀任职的本地报社。"
+        },
+        {
+          "id": "org-union",
+          "name": "雾港码头工会",
+          "type": "association",
+          "description": "阿澈所在的码头工会。"
+        },
+        {
+          "id": "org-us",
+          "name": "美国",
+          "type": "country",
+          "description": "艾琳的国籍所属国家。"
+        }
+      ],
+      "memberships": [
+        {
+          "id": "m-cn-shen",
+          "characterId": "c-shen",
+          "organizationId": "org-cn",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-cn-lin",
+          "characterId": "c-lin",
+          "organizationId": "org-cn",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-cn-zhou",
+          "characterId": "c-zhou",
+          "organizationId": "org-cn",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-cn-ache",
+          "characterId": "c-ache",
+          "organizationId": "org-cn",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-cn-linfu",
+          "characterId": "c-linfu",
+          "organizationId": "org-cn",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-cn-sister",
+          "characterId": "c-sister",
+          "organizationId": "org-cn",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-gov-shen-v1",
+          "characterId": "c-shen",
+          "organizationId": "org-gov",
+          "role": "警探",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-gov-shen-v3",
+          "characterId": "c-shen",
+          "organizationId": "org-gov",
+          "role": "警探",
+          "fromVolumeId": "v3",
+          "note": ""
+        },
+        {
+          "id": "m-city-shen-v1",
+          "characterId": "c-shen",
+          "organizationId": "org-city",
+          "role": "警探",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-city-shen-v3",
+          "characterId": "c-shen",
+          "organizationId": "org-city",
+          "role": "警探",
+          "fromVolumeId": "v3",
+          "note": ""
+        },
+        {
+          "id": "m-police-shen-v1",
+          "characterId": "c-shen",
+          "organizationId": "org-old-police",
+          "role": "警探",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-police-shen-v3",
+          "characterId": "c-shen",
+          "organizationId": "org-old-police",
+          "role": "警探",
+          "fromVolumeId": "v3",
+          "note": ""
+        },
+        {
+          "id": "m-gov-zhou",
+          "characterId": "c-zhou",
+          "organizationId": "org-gov",
+          "role": "老警察",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-city-zhou",
+          "characterId": "c-zhou",
+          "organizationId": "org-city",
+          "role": "老警察",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-police-zhou",
+          "characterId": "c-zhou",
+          "organizationId": "org-old-police",
+          "role": "老警察",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-gov-linfu",
+          "characterId": "c-linfu",
+          "organizationId": "org-gov",
+          "role": "职员",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-city-linfu",
+          "characterId": "c-linfu",
+          "organizationId": "org-city",
+          "role": "职员",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-port-linfu",
+          "characterId": "c-linfu",
+          "organizationId": "org-port",
+          "role": "职员",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-city-erin",
+          "characterId": "c-erin",
+          "organizationId": "org-city",
+          "role": "外籍顾问",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-port-erin",
+          "characterId": "c-erin",
+          "organizationId": "org-port",
+          "role": "外籍顾问",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "m-us-erin",
+          "characterId": "c-erin",
+          "organizationId": "org-us",
+          "role": "国籍",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-daily-lin",
+          "characterId": "c-lin",
+          "organizationId": "org-daily",
+          "role": "记者",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "m-union-ache",
+          "characterId": "c-ache",
+          "organizationId": "org-union",
+          "role": "成员",
+          "fromVolumeId": "v1",
+          "note": ""
+        }
+      ],
+      "characterRelations": [
+        {
+          "id": "r-zhou-shen",
+          "fromCharacterId": "c-zhou",
+          "toCharacterId": "c-shen",
+          "kind": "mentor",
+          "direction": "one-way",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "r-shen-lin",
+          "fromCharacterId": "c-shen",
+          "toCharacterId": "c-lin",
+          "kind": "partner",
+          "direction": "two-way",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "r-shen-ache",
+          "fromCharacterId": "c-shen",
+          "toCharacterId": "c-ache",
+          "kind": "superior",
+          "direction": "one-way",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "r-lin-linfu",
+          "fromCharacterId": "c-lin",
+          "toCharacterId": "c-linfu",
+          "kind": "family",
+          "direction": "two-way",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "r-ache-sister",
+          "fromCharacterId": "c-ache",
+          "toCharacterId": "c-sister",
+          "kind": "family",
+          "direction": "two-way",
+          "fromVolumeId": "v1",
+          "note": ""
+        },
+        {
+          "id": "r-zhou-linfu",
+          "fromCharacterId": "c-zhou",
+          "toCharacterId": "c-linfu",
+          "kind": "colleague",
+          "direction": "two-way",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "r-shen-zhou-v2",
+          "fromCharacterId": "c-shen",
+          "toCharacterId": "c-zhou",
+          "kind": "rival",
+          "direction": "one-way",
+          "fromVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "r-erin-linfu",
+          "fromCharacterId": "c-erin",
+          "toCharacterId": "c-linfu",
+          "kind": "colleague",
+          "direction": "two-way",
+          "fromVolumeId": "v1",
+          "toVolumeId": "v2",
+          "note": ""
+        },
+        {
+          "id": "r-erin-shen",
+          "fromCharacterId": "c-erin",
+          "toCharacterId": "c-shen",
+          "kind": "other",
+          "direction": "one-way",
+          "fromVolumeId": "v2",
+          "toVolumeId": "v2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "book-night",
+      "title": "夜航",
+      "subtitle": "一部短篇海上悬疑",
+      "genre": "悬疑 / 短篇",
+      "targetWords": 60000,
+      "protagonistId": "c-gu",
+      "bookOutline": "一次夜航，一只不在清单上的箱子。\n\n顾临选择不问；轮机长在下面敲了三下。",
+      "volumes": [
+        {
+          "id": "n1",
+          "bookId": "book-night",
+          "title": "第一卷 · 夜航",
+          "order": 1,
+          "mainConflict": "夜航船上的神秘箱子：顾临必须决定是否打开它。",
+          "volumeOutline": "本卷主矛盾：顾临在夜航船上发现一只不在清单上的箱子。\n\n次要矛盾：轮机长知道箱子的事，却只敲了三下管道。\n\n本卷结束：天亮前，顾临打开箱子。",
+          "acts": [
+            {
+              "id": "n1-main-qi",
+              "kind": "qi",
+              "summary": "夜航离港，货舱多了一只箱子。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "n1-main-qi-seg-1",
+                  "actId": "n1-main-qi",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-qi-s1"
+                  ]
+                },
+                {
+                  "id": "n1-main-qi-seg-2",
+                  "actId": "n1-main-qi",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-qi-s2"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "n1-main-cheng",
+              "kind": "cheng",
+              "summary": "轮机长发现箱子里的声音。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "n1-main-cheng-seg-1",
+                  "actId": "n1-main-cheng",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-cheng-s1"
+                  ]
+                },
+                {
+                  "id": "n1-main-cheng-seg-2",
+                  "actId": "n1-main-cheng",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-cheng-s2"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "n1-main-zhuan",
+              "kind": "zhuan",
+              "summary": "船在雾中偏离航线。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 60000,
+              "segments": [
+                {
+                  "id": "n1-main-zhuan-seg-1",
+                  "actId": "n1-main-zhuan",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-zhuan-s1"
+                  ]
+                },
+                {
+                  "id": "n1-main-zhuan-seg-2",
+                  "actId": "n1-main-zhuan",
+                  "index": 2,
+                  "title": "场段 2",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-zhuan-s2"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            },
+            {
+              "id": "n1-main-he",
+              "kind": "he",
+              "summary": "天亮前，顾临打开箱子。",
+              "entry": "",
+              "exit": "",
+              "turningPoint": "",
+              "targetWords": 30000,
+              "segments": [
+                {
+                  "id": "n1-main-he-seg-1",
+                  "actId": "n1-main-he",
+                  "index": 1,
+                  "title": "场段 1",
+                  "beat": "",
+                  "pace": "normal",
+                  "sceneIds": [
+                    "n1-he-s1"
+                  ]
+                }
+              ],
+              "sceneIds": []
+            }
+          ],
+          "sublines": [
+            {
+              "id": "n1-ji",
+              "name": "支线 · 轮机长的三下敲击",
+              "kind": "sub",
+              "color": "#b07d3a",
+              "theme": "轮机长知道箱子的事，却选择改航线",
+              "acts": [
+                {
+                  "id": "n1-ji-qi",
+                  "lineId": "n1-ji",
+                  "kind": "qi",
+                  "summary": "轮机长在离港前就看见了那只箱子。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": []
+                },
+                {
+                  "id": "n1-ji-cheng",
+                  "lineId": "n1-ji",
+                  "kind": "cheng",
+                  "summary": "他听见箱子里有声音，却没有报告。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "n1-cheng-s2"
+                  ]
+                },
+                {
+                  "id": "n1-ji-zhuan",
+                  "lineId": "n1-ji",
+                  "kind": "zhuan",
+                  "summary": "他改了航线。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "n1-zhuan-s1"
+                  ]
+                },
+                {
+                  "id": "n1-ji-he",
+                  "lineId": "n1-ji",
+                  "kind": "he",
+                  "summary": "他把自己锁进机舱。",
+                  "entry": "",
+                  "exit": "",
+                  "turningPoint": "",
+                  "targetWords": 20000,
+                  "segments": [],
+                  "sceneIds": [
+                    "n1-he-s1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "scenes": [
+            {
+              "id": "n1-qi-s1",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-qi-seg-1"
+              },
+              "order": 1,
+              "title": "凌晨两点",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-gu",
+                "c-ji"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-qi-s1-ov1",
+                  "name": "V1",
+                  "text": "凌晨两点｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-qi-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-qi-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-deck"
+            },
+            {
+              "id": "n1-qi-s2",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-qi-seg-2"
+              },
+              "order": 1,
+              "title": "不在清单上的箱子",
+              "storyTime": "九日前",
+              "characterIds": [
+                "c-gu"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-qi-s2-ov1",
+                  "name": "V1",
+                  "text": "不在清单上的箱子｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-qi-s2-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-qi-s2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "written",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-cabin"
+            },
+            {
+              "id": "n1-cheng-s1",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-cheng-seg-1"
+              },
+              "order": 1,
+              "title": "三下敲击",
+              "storyTime": "七日前",
+              "characterIds": [
+                "c-gu",
+                "c-ji"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-cheng-s1-ov1",
+                  "name": "V1",
+                  "text": "三下敲击｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-cheng-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-cheng-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-night-port"
+            },
+            {
+              "id": "n1-cheng-s2",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-cheng-seg-2"
+              },
+              "order": 1,
+              "title": "货舱的声音",
+              "storyTime": "六日前",
+              "characterIds": [
+                "c-gu"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-cheng-s2-ov1",
+                  "name": "V1",
+                  "text": "货舱的声音｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-cheng-s2-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-cheng-s2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "n1-ji-cheng"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-deck"
+            },
+            {
+              "id": "n1-zhuan-s1",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-zhuan-seg-1"
+              },
+              "order": 1,
+              "title": "偏离航线",
+              "storyTime": "五日前",
+              "characterIds": [
+                "c-gu",
+                "c-ji"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-zhuan-s1-ov1",
+                  "name": "V1",
+                  "text": "偏离航线｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-zhuan-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-zhuan-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "n1-ji-zhuan"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-cabin"
+            },
+            {
+              "id": "n1-zhuan-s2",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-zhuan-seg-2"
+              },
+              "order": 1,
+              "title": "雾中的灯",
+              "storyTime": "当夜",
+              "characterIds": [
+                "c-gu"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-zhuan-s2-ov1",
+                  "name": "V1",
+                  "text": "雾中的灯｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-zhuan-s2-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-zhuan-s2-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-night-port"
+            },
+            {
+              "id": "n1-he-s1",
+              "volumeId": "n1",
+              "container": {
+                "type": "segment",
+                "segmentId": "n1-main-he-seg-1"
+              },
+              "order": 1,
+              "title": "天亮之前",
+              "storyTime": "十日前",
+              "characterIds": [
+                "c-gu",
+                "c-ji"
+              ],
+              "outlineVersions": [
+                {
+                  "id": "n1-he-s1-ov1",
+                  "name": "V1",
+                  "text": "天亮之前｜目标：沈砚推进调查；冲突：线索被人先一步抹去；结果：留下新的疑问。",
+                  "revision": 1,
+                  "createdAt": 0,
+                  "updatedAt": 0
+                }
+              ],
+              "activeOutlineVersionId": "n1-he-s1-ov1",
+              "draft": "节拍 1：沈砚进入现场，注意到异常。\n节拍 2：与在场者发生试探性对话。\n节拍 3：线索出现，但代价是新的疑问。",
+              "draftBasedOnOutlineVersionId": "n1-he-s1-ov1",
+              "draftBasedOnRevision": 1,
+              "status": "drafted",
+              "subActIds": [
+                "n1-ji-he"
+              ],
+              "notes": "",
+              "staleBody": false,
+              "locationId": "loc-deck"
+            }
+          ],
+          "chapters": [
+            {
+              "id": "n1-ch1",
+              "volumeId": "n1",
+              "index": 1,
+              "title": "第 1 章 · 离港",
+              "text": "夜航船在凌晨两点离港。\n\n顾临站在驾驶舱里，看着岸上的灯一盏一盏熄灭。轮机长在下面敲了三下管道，那是他们约定的信号。\n\n货舱里多了一只箱子。清单上没有它。\n\n顾临没有问。他只是把船头对准了更深的黑暗。",
+              "targetWords": 3000,
+              "status": "draft",
+              "mappings": [
+                {
+                  "id": "n1-ch1-m1",
+                  "sceneId": "n1-qi-s1",
+                  "coverage": "full",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "id": "c-gu",
+          "name": "顾临",
+          "role": "主角 / 船长",
+          "description": "选择不看的船长。",
+          "arc": "从回避到打开箱子。"
+        },
+        {
+          "id": "c-ji",
+          "name": "轮机长",
+          "role": "轮机长",
+          "description": "敲了三下管道的人。",
+          "arc": "从沉默到改航线。"
+        }
+      ],
+      "locations": [
+        {
+          "id": "loc-deck",
+          "name": "驾驶舱",
+          "type": "地点",
+          "description": "夜航船的最高处。"
+        },
+        {
+          "id": "loc-cabin",
+          "name": "货舱",
+          "type": "地点",
+          "description": "多了一只箱子的地方。"
+        },
+        {
+          "id": "loc-night-port",
+          "name": "夜港",
+          "type": "地点",
+          "description": "凌晨两点离港的码头。"
+        }
+      ],
+      "events": [
+        {
+          "id": "ev-night-1",
+          "title": "离港",
+          "time": "凌晨两点",
+          "locationId": "loc-night-port",
+          "characterIds": [
+            "c-gu",
+            "c-ji"
+          ],
+          "sceneId": "n1-qi-s1",
+          "note": "一只不在清单上的箱子被装上船。"
+        }
+      ],
+      "connections": [
+        {
+          "id": "conn-night-1",
+          "fromType": "act",
+          "fromId": "n1-ji-zhuan",
+          "toType": "act",
+          "toId": "n1-main-zhuan",
+          "kind": "causal",
+          "note": "轮机长改航线，把本卷主线推进转。",
+          "fulfilled": false
+        }
+      ],
+      "organizations": [
+        {
+          "id": "org-night-ship",
+          "name": "夜航船",
+          "type": "company",
+          "description": "顾临与轮机长所在的货船。"
+        }
+      ],
+      "memberships": [
+        {
+          "id": "m-night-gu",
+          "characterId": "c-gu",
+          "organizationId": "org-night-ship",
+          "role": "船长",
+          "fromVolumeId": "n1",
+          "note": ""
+        },
+        {
+          "id": "m-night-ji",
+          "characterId": "c-ji",
+          "organizationId": "org-night-ship",
+          "role": "轮机长",
+          "fromVolumeId": "n1",
+          "note": ""
+        }
+      ],
+      "characterRelations": [
+        {
+          "id": "r-night-gu-ji",
+          "fromCharacterId": "c-gu",
+          "toCharacterId": "c-ji",
+          "kind": "superior",
+          "direction": "one-way",
+          "fromVolumeId": "n1",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
